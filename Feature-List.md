@@ -25,5 +25,8 @@ _second degree_, a [Tinder](https://tinder.com/) clone, is a dating app that mat
 
 # Bonus MVP
 
-#### 8. Invite Code Given By a Friend to Join other Mutual Friends
+#### 8. View your Matches 
+* Page that allows you to view your matches.
+
+#### 9. Invite Code Given By a Friend to Join other Mutual Friends
 * A friend can give their invite code to a friend, and the friend is automatically logged onto that server, where that server is where all ones second degree friends are.
