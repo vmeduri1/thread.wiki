@@ -2,4 +2,5 @@
 _second degree_ is a dating app for people who have a common mutual friend(s) to talk to each other and go on dates! Inspired by [Tinder](https://tinder.com/), users can interact with each other, swipe left or right, and match!
 
 ## [Feature List](https://github.com/vmeduri1/second_degree/wiki/Feature-List)
+List of features needed for the minimum viable product, MVP.
 
