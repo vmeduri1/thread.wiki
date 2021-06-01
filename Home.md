@@ -10,5 +10,8 @@ Schema of the POSTGRESql database.
 ## [Backend/API Routes](https://github.com/vmeduri1/second_degree/wiki/Backend-API-Routes)
 API routes that can access the backend to interact with the database.
 
+## [Frontend Routes](https://github.com/vmeduri1/second_degree/wiki/Frontend-Routes)
+Routes that the user can interact with.
+
 
 
