@@ -17,3 +17,6 @@
 ### `/profile`
 - **GET** - Gets a user's profile (`/profile`)
 - **POST** - Allows a user go update their profile (`/profile`)
+
+### `/matches`
+- **GET** - Queries for a user's matches.
