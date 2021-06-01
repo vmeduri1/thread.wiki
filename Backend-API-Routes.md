@@ -12,8 +12,8 @@
 # Users
 
 ### `/`
-- **GET** - Gets a list of potential matches.
+- **GET** - Gets a list of potential matches (`/`)
 
 ### `/profile`
-- **GET** - Gets a user's profile 
-- **POST** - Allows a user go update their profile
+- **GET** - Gets a user's profile (`/profile`)
+- **POST** - Allows a user go update their profile (`/profile`)
