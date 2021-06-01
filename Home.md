@@ -6,3 +6,5 @@ List of features needed for the minimum viable product, MVP.
 
 ## [Database Schema](https://github.com/vmeduri1/second_degree/wiki/Database-Schema)
 Schema of the POSTGRESql database.
+
+## 
