@@ -4,3 +4,5 @@ _second degree_ is a dating app for people who have a common mutual friend(s) to
 ## [Feature List](https://github.com/vmeduri1/second_degree/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP.
 
+## [Database Schema](https://github.com/vmeduri1/second_degree/wiki/Database-Schema)
+Schema of the POSTGRESql database.
