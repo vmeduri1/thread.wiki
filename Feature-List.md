@@ -20,7 +20,10 @@ _second degree_, a [Tinder](https://tinder.com/) clone, is a dating app that mat
 #### 6. Delete Matches
 * Users can delete matches they've gotten.
 
+#### 7. Add a Friend
+* Allows you to add a friend once you've matched with them.
+
 # Bonus MVP
 
-#### 7. Invite Code Given By a Friend to Join other Mutual Friends
+#### 8. Invite Code Given By a Friend to Join other Mutual Friends
 * A friend can give their invite code to a friend, and the friend is automatically logged onto that server, where that server is where all ones second degree friends are.
