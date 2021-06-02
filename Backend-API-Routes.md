@@ -12,7 +12,7 @@
 # Users
 
 ### `/`
-- **GET** - Gets a list of potential matches (`/`)
+- **GET** - Gets a list of potential matches (`/`) from a query of the friends table
 
 ### `/profile`
 - **GET** - Gets a user's profile (`/profile`)
