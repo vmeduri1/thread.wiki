@@ -14,4 +14,4 @@ API routes that can access the backend to interact with the database.
 Routes that the user can interact with.
 
 ## [Wireframe](https://github.com/vmeduri1/second_degree/wiki/Wireframe)
-
+Wireframe for the frontend pages.
