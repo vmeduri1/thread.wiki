@@ -17,16 +17,13 @@ _second degree_, a [Tinder](https://tinder.com/) clone, is a dating app that mat
 #### 5. User Profiles
 * Users can have profiles where descriptions of them and pictures of them can be posted. You can also see the mutual friend you have with that person.
 
-#### 6. Delete Matches
-* Users can delete matches they've gotten.
-
-#### 7. Add a Friend
+#### 6. Add a Friend
 * Allows you to add a friend once you've matched with them.
+
+#### 7. View your Matches / Delete Matches
+* Page that allows you to view and delete your matches.
 
 # Bonus MVP
 
-#### 8. View your Matches 
-* Page that allows you to view your matches.
-
-#### 9. Invite Code Given By a Friend to Join other Mutual Friends
+#### 8. Invite Code Given By a Friend to Join other Mutual Friends
 * A friend can give their invite code to a friend, and the friend is automatically logged onto that server, where that server is where all ones second degree friends are.
