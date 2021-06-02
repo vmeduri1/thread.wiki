@@ -6,3 +6,4 @@ This page allows a user to edit their profile picture and bio.
 
 ## `/matches`
 This page displays a user's matches and allows them to message them.
+              
