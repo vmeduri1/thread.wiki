@@ -13,22 +13,19 @@
 ### `api/users`
 - **POST** - Creates a user
 
-### `/`
-- **GET** - Gets a list of potential matches (`/`) from a query of the friends table
-
 ### `/profile`
-- **GET** - Gets a user's profile (`/profile`)
-- **PUT** - Allows a user go update their profile 
+- **GET** - `/api/profile` - Gets a user's profile (`/profile`)
+- **PUT** - `/api/profile/:id` - Allows a user go update their profile 
 
 ### `/matches`
-- **GET** - Queries for a user's matches (`/matches`)
-- **POST** - Creates a new match between two users 
-- **PUT** - Updates if the users have seen each other or not
+- **GET** - `/api/matches` - Queries for a user's matches (`/matches`)
+- **POST** - `/api/matches` - Creates a new match between two users 
+- **PUT** - `/api/matches` - Updates if the users have seen each other or not
 
 ### `/messages`
-- **GET** - Allows a user to view their messages with another user (`/messages`)
-- **POST** - Allows a user to post/create a new message
-- **DELETE** - Allows a user to delete a new message
+- **GET** `/api/messages` - Allows a user to view their messages with another user (`/messages`)
+- **POST** `/api/messages` - Allows a user to post/create a new message
+- **DELETE** `/api/messages/:id` - Allows a user to delete a new message
 
 ### `/friends`
-- **POST** - Adds a friend to a user's friends list (`/friends`) 
+- **POST** - `/api/friends` - Adds a friend to a user's friends list (`/friends`) `
