@@ -20,7 +20,7 @@
 ### `/matches`
 - **GET** - `/api/matches` - Queries for a user's matches (`/matches`)
 - **POST** - `/api/matches` - Creates a new match between two users 
-- **PUT** - `/api/matches` - Updates if the users have seen each other or not
+- **PUT** - `/api/matches/:id` - Updates if the users have seen each other or not
 
 ### `/messages`
 - **GET** `/api/messages` - Allows a user to view their messages with another user (`/messages`)
