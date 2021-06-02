@@ -28,4 +28,4 @@
 - **DELETE** `/api/messages/:id` - Allows a user to delete a new message
 
 ### `/friends`
-- **POST** - `/api/friends` - Adds a friend to a user's friends list (`/friends`) `
+- **POST** - `/api/friends` - Adds a friend to a user's friends list (`/friends`)
