@@ -11,6 +11,7 @@
 
 # Users
 ### `api/users`
+- **GET** - Gets all users on the app
 - **POST** - Creates a user
 
 ### `/profile`
